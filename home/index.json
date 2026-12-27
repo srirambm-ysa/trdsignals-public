@@ -1,13 +1,13 @@
 {
  "schema": "1.0",
- "updated_at": "2026-12-24T14:03:05Z",
+ "updated_at": "2026-12-27T05:45:42Z",
  "entries": [
   {
    "date": "2026-12-24",
    "as_of": "2026-12-24",
-   "run_date": "2026-12-24",
-   "archived_at": "2026-12-24T14:03:05Z",
-   "generated_at": "2026-12-24T13:03:52Z",
+   "run_date": "2026-12-27",
+   "archived_at": "2026-12-27T05:45:42Z",
+   "generated_at": "2026-12-27T05:45:19Z",
    "run_id": "2f5d48314c9e",
    "strategy_name": "Quality Momentum",
    "strategy_version": "v1",
@@ -41,8 +41,8 @@
    },
    "degraded": false,
    "file": "home/2026/2026-12-24.json",
-   "sha256": "30bb12d39750c313e9b8a7edb50600ebacd1cabaeeb23be00109f37578147ef2",
-   "bytes": 60309,
+   "sha256": "2fb1800b876af4e7334343317892d4e0ca9b27117e6f6a1dc8cc462f044eafa9",
+   "bytes": 60209,
    "archive_schema": "1.0"
   }
  ]
