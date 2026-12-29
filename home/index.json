@@ -1,7 +1,50 @@
 {
  "schema": "1.0",
- "updated_at": "2026-12-27T05:45:42Z",
+ "updated_at": "2026-12-29T13:03:45Z",
  "entries": [
+  {
+   "date": "2026-12-29",
+   "as_of": "2026-12-29",
+   "run_date": "2026-12-29",
+   "archived_at": "2026-12-29T13:03:45Z",
+   "generated_at": "2026-12-29T13:03:26Z",
+   "run_id": "3d8339e201c1",
+   "strategy_name": "Quality Momentum",
+   "strategy_version": "v1",
+   "regime_state": "RISK_ON",
+   "context_label": "Green",
+   "context_color": "green",
+   "counts": {
+    "symbols": 496,
+    "buy": 0,
+    "hold": 60,
+    "watch": 271,
+    "sell": 0,
+    "none": 165,
+    "episodes_total": 329,
+    "charts": 497,
+    "companies": 500,
+    "shareholding": 474
+   },
+   "ok": {
+    "quotes": true,
+    "news": true,
+    "events": true,
+    "ipos": true,
+    "smart_money": true,
+    "risk_appetite": true,
+    "amfi": true,
+    "fii_dii": true,
+    "sebi_mf": true,
+    "policy": true,
+    "macro": true
+   },
+   "degraded": false,
+   "file": "home/2026/2026-12-29.json",
+   "sha256": "97406413e7c420d1ba31dfd157e89f82f13768475ec3c05511a08c926030054c",
+   "bytes": 60921,
+   "archive_schema": "1.0"
+  },
   {
    "date": "2026-12-24",
    "as_of": "2026-12-24",
